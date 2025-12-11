@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f0c29,#302b63,#24243e);
+    font-family: 'Courier New', Courier, monospace;
+}
+.title{
+    color: #ffff;
+    text-align: center;
+}
+.clock-container{
+    padding: 30px 50px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.clock{
+    font-size: 3rem;
+    letter-spacing: 4px;
+    text-shadow: 0 0 10px #00eaff94, 
+                 0 0 20px #00eaff94,
+                 0 0 40px #00eaff94;
+    font-weight: 600;             
+}
