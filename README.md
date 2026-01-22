@@ -46,5 +46,5 @@ This project displays the current time in real-time and updates every second.
 
 1. Clone the repository  
    ```bash
-   git clone https://github.com/your-username/digital-clock.git
+   git clone https://github.com/CodeWithPurnendra/Digital-Clock.git
 2. Open index.html in your browser
