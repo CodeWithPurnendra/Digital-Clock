@@ -24,16 +24,6 @@ This project displays the current time in real-time and updates every second.
 ---
 
 
----
-
-## 📸 Preview
-
-![Digital Clock Preview](preview.png)
-
-> *(Add a screenshot of your project and name it `preview.png` for better presentation)*
-
----
-
 ## ⚙️ How It Works
 
 - JavaScript fetches the current time using the `Date()` object
